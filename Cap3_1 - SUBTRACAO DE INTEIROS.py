@@ -9,6 +9,8 @@ calc = num1 - num2
 
 print(f"\n\tA subtracao de {num1} - {num2} é = {calc}\n")'''
 
+print("\nCALCULO OPERAÇÕES DE INTEIROS")
+
 num1 = int(input("\nDigite o primeiro número inteiro: "))
 num2 = int(input("Digite o segundo número inteiro: "))
 
